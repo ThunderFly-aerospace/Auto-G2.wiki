@@ -14,14 +14,19 @@ Pro určení polohy listu s nějakým jádrem byl vymyšlen následující postu
 ### Používání MeshLabu
 MeshLab [www.meshlab.net](http://www.meshlab.net/) je program pro práci s 3D síťemi. Do programu lze importovat STL soubor a následně na něm počítat různé parametry. 
 
-Pro naše účely stačí do programu importoval vyrenderovaný .STL soubor listu. V programu je potřeba zapout zobrazení postraního sloupce s detaily. Pak v ** -> ** nechat určit těžiště listu. V pravém sloupci bude vypsáno někalik hodnot. Je potřeba vybrat hodnotu ```center of gravity``` a tu si zkpírovat. 
+Pro naše účely stačí do programu importoval vyrenderovaný .STL soubor listu. (```File -> Import Mesh ...```) V programu je potřeba následně zapout zobrazení postraního sloupce s detaily (``` View -> Show Layer dialog ```). Pak v ```Filters -> Quality Measure and Computation -> Compute Geometric Computations``` nechat určit těžiště listu. V pravém sloupci bude vypsáno někalik hodnot. Je potřeba vybrat hodnotu ```Center of Mass``` a tu si zkpírovat.
+
+![MeshLab](https://github.com/ThunderFly-aerospace/Auto-G2/raw/master/doc/wiki/meshlab_1.png)
+
 
 ### Jupiter notebook
-[Jupyter notebook](https://jupyter.org/) je interaktivní prostředí pro běh python skriptů. Pro výpočet těžiště listů s dalšími výztuhami máme připravený [notebook](***), do kterého stačí zadat těžiště listu získané z MeshLabu a pak parametry jednotlivých závaží. Předpokládá se, že tato závaží jsou dráty s konstantní hustotou a průměrem.
+[Jupyter notebook](https://jupyter.org/) je interaktivní prostředí pro běh python skriptů. Pro výpočet těžiště listů s dalšími výztuhami máme připravený notebook [rotor_cog.ipynb](https://github.com/ThunderFly-aerospace/Auto-G2/blob/master/doc/rotor_cog.ipynb), do kterého stačí zadat těžiště listu získané z MeshLabu a pak parametry jednotlivých závaží. Předpokládá se, že tato závaží jsou dráty s konstantní hustotou a průměrem.
 
 Ke každé výztuze je potřeba zadat následující informace:
 * Hustotu
 * Průměr drátu
 * Polohu - vůči souradnicím modelu.
 
-Po spuštění celého skriptu je na vypsaná výsledná poloha těžiště.
+Pokud jedna z výztuh nebude využita je možné ji vypout nastavením nulového průměru.
+
+Po spuštění celého skriptu je na vypsána předpokládaná a výsledná poloha těžiště.
