@@ -38,4 +38,4 @@ Po spuštění celého skriptu je na vypsána předpokládaná a výsledná polo
 ### Bez Jupyter notebooku
 Alternativně lze celkové těžiště počítat ručně bez použití Jupyter notebooku. Tato varianta velmi není doporučena, protože přináší obrovské množství vzniku chyb. 
 
-Nejdříve je pomocí MeshLabu zjistit těžiště a objem (resp. hmotnost) vytištěného dílu. Následně je možné určit společné těžiště více objektů. Poustp je popsán na [české wikipedii](https://cs.wikipedia.org/wiki/T%C4%9B%C5%BEi%C5%A1t%C4%9B#Ur%C4%8Dov%C3%A1n%C3%AD_polohy_t%C4%9B%C5%BEi%C5%A1t%C4%9B).
+Nejdříve je pomocí MeshLabu zjistit těžiště a objem (resp. hmotnost) vytištěného dílu. Následně je možné určit společné těžiště více objektů. Postup je popsán na [české wikipedii](https://cs.wikipedia.org/wiki/T%C4%9B%C5%BEi%C5%A1t%C4%9B#Ur%C4%8Dov%C3%A1n%C3%AD_polohy_t%C4%9B%C5%BEi%C5%A1t%C4%9B).
