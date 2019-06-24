@@ -19,7 +19,7 @@ Pro naše účely stačí do programu importoval vyrenderovaný .STL soubor list
 ![MeshLab](https://github.com/ThunderFly-aerospace/Auto-G2/raw/master/doc/wiki/meshlab_1.png)
 
 
-### Jupiter notebook
+### Jupyter notebook
 [Jupyter notebook](https://jupyter.org/) je interaktivní prostředí pro běh python skriptů. Pro výpočet těžiště listů s dalšími výztuhami máme připravený notebook [rotor_cog.ipynb](https://github.com/ThunderFly-aerospace/Auto-G2/blob/master/doc/rotor_cog.ipynb), do kterého stačí zadat těžiště listu získané z MeshLabu a pak parametry jednotlivých závaží. Předpokládá se, že tato závaží jsou dráty s konstantní hustotou a průměrem.
 
 Potřebné informace o tisknutelných částech:
