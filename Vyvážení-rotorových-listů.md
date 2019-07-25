@@ -14,6 +14,8 @@ Pro určení polohy listu s nějakým jádrem byl vymyšlen následující postu
 ### Používání MeshLabu
 MeshLab [www.meshlab.net](http://www.meshlab.net/) je program pro práci s 3D síťemi. Do programu lze importovat STL soubor a následně na něm počítat různé parametry. 
 
+Před začátkem výpočtu pozice těžiště v MashLabu je důležité mít aktuální verzi STL rotorového listu.
+
 Pro naše účely stačí do programu importoval vyrenderovaný .STL soubor listu. (```File -> Import Mesh ...```) V programu je potřeba následně zapout zobrazení postraního sloupce s detaily (``` View -> Show Layer dialog ```). Pak v ```Filters -> Quality Measure and Computation -> Compute Geometric Computations``` nechat určit těžiště listu. V pravém sloupci bude vypsáno někalik hodnot. Je potřeba vybrat hodnotu ```Center of Mass``` a tu si zkpírovat.
 
 ![MeshLab](https://github.com/ThunderFly-aerospace/Auto-G2/raw/master/doc/wiki/meshlab_1.png)
